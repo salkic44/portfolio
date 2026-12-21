@@ -1,391 +1,467 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adnan Salkić — Director of Photography &amp; Gaffer</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adnan Salkić (Adnan Visuals) — DoP & Gaffer | Slovenia</title>
+  <meta name="description" content="Adnan Salkić (Adnan Visuals) — Freelance Director of Photography, Gaffer, and Camera Operator based in Maribor, Slovenia. Music videos, short films, documentaries, and live productions.">
+  <meta name="keywords" content="Adnan Salkić, Adnan Salkic, Adnan Visuals, adnanvisuals, DoP Slovenia, Director of Photography Maribor, Gaffer Slovenia, Camera Operator, snemalec Maribor, osvetljevalec">
+  <link rel="canonical" href="https://adnanvisuals.com/">
 
-    <!-- Inline SVG Favicon: Bold White 'AS' on Pure Black Square -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080808'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='Arial Black, Impact, sans-serif' font-weight='900' font-size='30' letter-spacing='-1'%3EAS%3C/text%3E%3C/svg%3E">
+  <!-- Open Graph / WhatsApp / Discord / LinkedIn -->
+  <meta property="og:title" content="Adnan Salkić — DoP & Gaffer">
+  <meta property="og:description" content="Director of Photography, Gaffer & Camera Operator based in Slovenia.">
+  <meta property="og:image" content="https://adnanvisuals.com/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="900">
+  <meta property="og:url" content="https://adnanvisuals.com/">
+  <meta property="og:type" content="website">
 
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Adnan Salkić — DoP & Gaffer">
+  <meta name="twitter:description" content="Director of Photography, Gaffer & Camera Operator based in Slovenia.">
+  <meta name="twitter:image" content="https://adnanvisuals.com/preview.jpg">
 
-    <!-- Google Fonts: Space Grotesk & IBM Plex Mono -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Favicon (inline AS monogram) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080808'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f5f5f5' font-family='sans-serif' font-weight='700' font-size='28' letter-spacing='-1'%3EAS%3C/text%3E%3C/svg%3E">
 
-    <style>
-        :root {
-            --bg-primary: #080808;
-            --text-primary: #FFFFFF;
-            --text-secondary: #A3A3A3;
-            --text-muted: #666666;
-            --border-subtle: #1C1C1C;
-            --font-display: 'Space Grotesk', sans-serif;
-            --font-mono: 'IBM Plex Mono', monospace;
-        }
+  <!-- JSON-LD Person Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Adnan Salkić",
+    "alternateName": ["Adnan Salkic", "Adnan Visuals", "adnanvisuals"],
+    "url": "https://adnanvisuals.com",
+    "jobTitle": "Director of Photography & Gaffer",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Maribor",
+      "addressCountry": "SI"
+    },
+    "sameAs": [
+      "https://instagram.com/adnanvisuals"
+    ]
+  }
+  </script>
 
-        body {
-            font-family: var(--font-display);
-            background-color: var(--bg-primary);
-            color: var(--text-primary);
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-        .font-display {
-            font-family: var(--font-display);
-            font-weight: 700;
-            letter-spacing: -0.03em;
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Space Grotesk"', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'monospace'],
+          },
+          colors: {
+            bg: '#080808',
+            surface: '#111111',
+            border: '#1f1f1f',
+            muted: '#888888',
+          }
         }
+      }
+    }
+  </script>
 
-        .font-mono-tech {
-            font-family: var(--font-mono);
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-        }
+  <style>
+    html, body {
+      background-color: #080808;
+      color: #f4f4f4;
+      overflow-x: hidden;
+    }
 
-        /* Contact buttons: pure monochrome, clean invert to solid white on hover */
-        .btn-mono {
-            border: 1px solid #2A2A2A;
-            background-color: #0E0E0E;
-            color: #FFFFFF;
-            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
-        }
-        .btn-mono:hover {
-            background-color: #FFFFFF;
-            color: #080808;
-            border-color: #FFFFFF;
-        }
-        .btn-mono svg {
-            transition: color 0.25s ease;
-        }
-        .btn-mono:hover svg {
-            color: #080808;
-        }
+    /* Subtle film grain overlay */
+    .grain-overlay {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 50;
+      opacity: 0.035;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    }
 
-        /* Video card hover: subtle monochrome frame highlight & gentle scale */
-        .video-card-frame {
-            border: 1px solid var(--border-subtle);
-            transition: border-color 0.3s ease;
-        }
-        .video-card:hover .video-card-frame {
-            border-color: #555555;
-        }
-        .video-card:hover .video-thumb {
-            transform: scale(1.03);
-            opacity: 0.94;
-        }
-        .video-card:hover .play-circle {
-            border-color: #FFFFFF;
-            background-color: #FFFFFF;
-            color: #080808;
-            transform: scale(1.06);
-        }
+    /* Subtle radial atmospheric glow behind hero */
+    .hero-glow {
+      background: radial-gradient(ellipse 60% 55% at 50% 45%, rgba(255, 255, 255, 0.055) 0%, rgba(8, 8, 8, 0) 75%);
+    }
 
-        /* Lightbox modal transitions */
-        .lightbox-overlay {
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.25s ease;
-        }
-        .lightbox-overlay.is-open {
-            opacity: 1;
-            pointer-events: auto;
-        }
-
-        /* Sleek dark scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #080808;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #1C1C1C;
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #333333;
-        }
-    </style>
-<meta property="og:title" content="Adnan Salkić — DoP / Gaffer" />
-<meta property="og:description" content="Cinematography & Lighting Portfolio" />
-<meta property="og:image" content="https://adnanvisuals.com/preview.jpg" />
-<meta property="og:url" content="https://adnanvisuals.com" />
-<meta property="og:type" content="website" />
-
+    /* Tab transition */
+    .tab-btn {
+      position: relative;
+      transition: color 0.2s ease;
+    }
+    .tab-btn.active {
+      color: #ffffff;
+    }
+    .tab-btn.active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -6px;
+      height: 1px;
+      background-color: #ffffff;
+    }
+  </style>
 </head>
-<body class="bg-[#080808] text-[#FFFFFF] min-h-screen flex flex-col selection:bg-white/20 selection:text-white relative overflow-x-hidden">
+<body class="font-sans antialiased selection:bg-white selection:text-black">
+  <div class="grain-overlay" aria-hidden="true"></div>
 
-    <!-- Hero / Intro Section -->
-    <header class="relative z-10 text-center pt-24 sm:pt-32 md:pt-36 pb-20 md:pb-24 px-6 flex flex-col items-center">
-        <div class="flex flex-col items-center max-w-4xl">
-            <h1 class="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl uppercase text-[#FFFFFF] leading-[0.95]">
-                Adnan Salkić
-            </h1>
-            <p class="text-base sm:text-xl md:text-2xl font-medium tracking-[0.18em] uppercase text-[#E5E5E5] mt-4 sm:mt-5">
-                Director of Photography &amp; Gaffer
-            </p>
-            <p class="font-mono-tech text-xs sm:text-sm text-[#A3A3A3] font-medium mt-6 sm:mt-7">
-                Based in <span class="text-[#FFFFFF]">Slovenia</span>
-                <span class="text-[#666666] mx-2">&mdash;</span>
-                Available <span class="text-[#FFFFFF]">Worldwide</span>
-            </p>
+  <!-- Sticky Minimal Nav -->
+  <header class="sticky top-0 z-40 w-full bg-[#080808]/85 backdrop-blur-md border-b border-[#1a1a1a]">
+    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="font-mono text-xs tracking-[0.22em] uppercase text-white hover:opacity-75 transition-opacity">
+        ADNAN SALKIĆ
+      </a>
+      <nav class="flex items-center gap-7 font-mono text-xs tracking-[0.14em] uppercase text-[#9a9a9a]">
+        <a href="#work" class="hover:text-white transition-colors">Work</a>
+        <a href="#about" class="hover:text-white transition-colors">About</a>
+      </nav>
+    </div>
+  </header>
 
-            <!-- Monochrome Contact Buttons -->
-            <div class="flex flex-wrap items-center justify-center gap-3.5 sm:gap-4 w-full mt-8 sm:mt-10">
-                <a href="mailto:hello@adnanvisuals.com" class="btn-mono font-mono-tech inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-lg text-xs sm:text-sm font-medium min-w-[168px]">
-                    <svg class="w-4 h-4 text-[#A3A3A3]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
-                    </svg>
-                    <span>Email</span>
-                </a>
-
-                <a href="https://instagram.com/adnanvisuals" target="_blank" rel="noopener noreferrer" class="btn-mono font-mono-tech inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-lg text-xs sm:text-sm font-medium min-w-[168px]">
-                    <svg class="w-4 h-4 text-[#A3A3A3]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
-                        <rect x="2.5" y="2.5" width="19" height="19" rx="5" ry="5"></rect>
-                        <circle cx="12" cy="12" r="4.2"></circle>
-                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
-                    </svg>
-                    <span>Instagram</span>
-                </a>
-            </div>
-        </div>
-    </header>
-
-    <!-- Main Portfolio Work Sections -->
-    <main class="relative z-10 flex-grow max-w-6xl w-full mx-auto px-6 pb-28 space-y-24 md:space-y-28">
-
-        <!-- 01. Director of Photography -->
-        <section id="dop" class="scroll-mt-10">
-            <h2 class="font-display text-2xl sm:text-3xl md:text-4xl uppercase text-[#FFFFFF] mb-10 pb-4 border-b border-[#1C1C1C] flex items-baseline gap-3.5 leading-tight">
-                <span class="font-mono-tech text-[#666666] text-base sm:text-lg font-medium shrink-0">01</span>
-                <span>Director of Photography</span>
-            </h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-12" id="grid-dop"></div>
-        </section>
-
-        <!-- 02. Gaffer -->
-        <section id="gaffer" class="scroll-mt-10">
-            <h2 class="font-display text-2xl sm:text-3xl md:text-4xl uppercase text-[#FFFFFF] mb-10 pb-4 border-b border-[#1C1C1C] flex items-baseline gap-3.5 leading-tight">
-                <span class="font-mono-tech text-[#666666] text-base sm:text-lg font-medium shrink-0">02</span>
-                <span>Gaffer</span>
-            </h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-12" id="grid-gaffer"></div>
-        </section>
-
-        <!-- 03. Camera Operator -->
-        <section id="camera-op" class="scroll-mt-10">
-            <h2 class="font-display text-2xl sm:text-3xl md:text-4xl uppercase text-[#FFFFFF] mb-10 pb-4 border-b border-[#1C1C1C] flex items-baseline gap-3.5 leading-tight">
-                <span class="font-mono-tech text-[#666666] text-base sm:text-lg font-medium shrink-0">03</span>
-                <span>Camera Operator</span>
-            </h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-12" id="grid-camera-op"></div>
-        </section>
-
-        <!-- 04. Production Assistant -->
-        <section id="pa" class="scroll-mt-10">
-            <h2 class="font-display text-2xl sm:text-3xl md:text-4xl uppercase text-[#FFFFFF] mb-10 pb-4 border-b border-[#1C1C1C] flex items-baseline gap-3.5 leading-tight">
-                <span class="font-mono-tech text-[#666666] text-base sm:text-lg font-medium shrink-0">04</span>
-                <span>Production Assistant</span>
-            </h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-12" id="grid-pa"></div>
-        </section>
-
-    </main>
-
-    <!-- Minimalist Footer -->
-    <footer id="contact" class="relative z-10 text-center py-20 border-t border-[#1C1C1C] mt-auto px-6">
-        <div class="font-mono-tech flex flex-col sm:flex-row justify-center items-center gap-5 sm:gap-12 text-xs sm:text-sm font-medium text-[#A3A3A3]">
-            <a href="mailto:hello@adnanvisuals.com" class="hover:text-[#FFFFFF] transition-colors duration-200 py-1">
-                hello@adnanvisuals.com
-            </a>
-            <a href="https://instagram.com/adnanvisuals" target="_blank" rel="noopener noreferrer" class="hover:text-[#FFFFFF] transition-colors duration-200 py-1">
-                @adnanvisuals
-            </a>
-        </div>
-
-        <p class="font-mono-tech mt-10 text-[11px] text-[#666666]">
-            &copy; 2026 Adnan Salkić
+  <main id="top">
+    <!-- Tightened Hero Header (reveals Featured Work immediately) -->
+    <section class="relative w-full hero-glow pt-20 pb-14 md:pt-28 md:pb-20 px-6 text-center">
+      <div class="max-w-3xl mx-auto flex flex-col items-center">
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-[-0.03em] text-white leading-[1.05]">
+          ADNAN SALKIĆ
+        </h1>
+        <p class="mt-3 md:mt-4 text-base sm:text-lg md:text-xl text-[#b5b5b5] font-normal tracking-[-0.01em]">
+          Director of Photography &amp; Gaffer
         </p>
-    </footer>
+        <p class="mt-2 font-mono text-[11px] sm:text-xs tracking-[0.2em] uppercase text-[#6e6e6e]">
+          Slovenia / Available Worldwide
+        </p>
+      </div>
+    </section>
 
-    <!-- Fullscreen Dark Lightbox Modal -->
-    <div id="video-lightbox" class="lightbox-overlay fixed inset-0 z-50 bg-black/95 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
-        <!-- Close Button -->
-        <button id="lightbox-close" type="button" aria-label="Close video player" class="absolute top-5 right-5 sm:top-8 sm:right-8 w-11 h-11 rounded-lg border border-[#2A2A2A] bg-[#0E0E0E] text-white hover:bg-white hover:text-[#080808] hover:border-white flex items-center justify-center transition-colors duration-200 cursor-pointer">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-            </svg>
+    <!-- 01 Featured Work -->
+    <section id="work" class="max-w-5xl mx-auto px-6 pt-6 pb-20 md:pb-28 scroll-mt-20">
+      <div class="flex items-baseline gap-3 mb-8 border-b border-[#1c1c1c] pb-4">
+        <span class="font-mono text-xs text-[#666666]">01</span>
+        <h2 class="font-mono text-xs tracking-[0.2em] uppercase text-[#d4d4d4]">Featured Work</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+        <!-- Card 1 -->
+        <button onclick="openVideo('spdiNRZk3Ao', &quot;Happy Ol' McWeasel - The Hanging Tree&quot;)" class="group text-left focus:outline-none">
+          <div class="relative aspect-video w-full overflow-hidden bg-[#121212] border border-[#1f1f1f]">
+            <img src="https://img.youtube.com/vi/spdiNRZk3Ao/hqdefault.jpg" alt="Happy Ol' McWeasel - The Hanging Tree" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
+          </div>
+          <div class="mt-3 flex items-baseline justify-between gap-4">
+            <h3 class="text-sm sm:text-base font-medium text-[#efefef] group-hover:text-white truncate">
+              Happy Ol' McWeasel - The Hanging Tree
+            </h3>
+            <span class="font-mono text-[11px] text-[#777777] shrink-0">Gaffer · Music Video</span>
+          </div>
         </button>
 
-        <!-- Modal Inner Container -->
-        <div class="w-full max-w-5xl flex flex-col gap-4" id="lightbox-content">
-            <div class="w-full aspect-video bg-black border border-[#1C1C1C] rounded-lg overflow-hidden shadow-2xl">
-                <iframe id="lightbox-iframe" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" frameborder="0" allowfullscreen title="Video Player" class="w-full h-full border-0"></iframe>
-            </div>
-            <div class="flex flex-wrap items-center justify-between gap-2 px-1">
-                <h3 id="lightbox-title" class="text-base sm:text-lg font-medium text-white"></h3>
-                <div id="lightbox-tags" class="flex flex-wrap gap-2"></div>
-            </div>
+        <!-- Card 2 -->
+        <button onclick="openVideo('dPQXvALlzrw', 'DEMM - Btw, Sploh Nisem Mel Nobene Rože')" class="group text-left focus:outline-none">
+          <div class="relative aspect-video w-full overflow-hidden bg-[#121212] border border-[#1f1f1f]">
+            <img src="https://img.youtube.com/vi/dPQXvALlzrw/hqdefault.jpg" alt="DEMM - Btw, Sploh Nisem Mel Nobene Rože" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
+          </div>
+          <div class="mt-3 flex items-baseline justify-between gap-4">
+            <h3 class="text-sm sm:text-base font-medium text-[#efefef] group-hover:text-white truncate">
+              DEMM - Btw, Sploh Nisem Mel Nobene Rože
+            </h3>
+            <span class="font-mono text-[11px] text-[#777777] shrink-0">Gaffer · Music Video</span>
+          </div>
+        </button>
+
+        <!-- Card 3 -->
+        <button onclick="openVideo('kqdIqtJxVFU', 'Danes v 80-ih (Kečup)')" class="group text-left focus:outline-none">
+          <div class="relative aspect-video w-full overflow-hidden bg-[#121212] border border-[#1f1f1f]">
+            <img src="https://img.youtube.com/vi/kqdIqtJxVFU/hqdefault.jpg" alt="Danes v 80-ih (Kečup)" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
+          </div>
+          <div class="mt-3 flex items-baseline justify-between gap-4">
+            <h3 class="text-sm sm:text-base font-medium text-[#efefef] group-hover:text-white truncate">
+              Danes v 80-ih (Kečup)
+            </h3>
+            <span class="font-mono text-[11px] text-[#777777] shrink-0">Gaffer · Short Film</span>
+          </div>
+        </button>
+
+        <!-- Card 4 -->
+        <button onclick="openVideo('VG9WPzafpGU', 'The Saraphines - Growing Bolder')" class="group text-left focus:outline-none">
+          <div class="relative aspect-video w-full overflow-hidden bg-[#121212] border border-[#1f1f1f]">
+            <img src="https://img.youtube.com/vi/VG9WPzafpGU/hqdefault.jpg" alt="The Saraphines - Growing Bolder" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
+          </div>
+          <div class="mt-3 flex items-baseline justify-between gap-4">
+            <h3 class="text-sm sm:text-base font-medium text-[#efefef] group-hover:text-white truncate">
+              The Saraphines - Growing Bolder
+            </h3>
+            <span class="font-mono text-[11px] text-[#777777] shrink-0">DoP · Music Video</span>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- 02 All Work -->
+    <section class="max-w-5xl mx-auto px-6 pb-24 md:pb-32">
+      <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-5 mb-8 border-b border-[#1c1c1c] pb-4">
+        <div class="flex items-baseline gap-3">
+          <span class="font-mono text-xs text-[#666666]">02</span>
+          <h2 class="font-mono text-xs tracking-[0.2em] uppercase text-[#d4d4d4]">All Work</h2>
         </div>
+
+        <div class="flex items-center gap-6 font-mono text-xs tracking-[0.12em] uppercase text-[#666666]" role="tablist">
+          <button class="tab-btn active hover:text-white" data-tab="dop" onclick="switchTab('dop')">DoP</button>
+          <button class="tab-btn hover:text-white" data-tab="gaffer" onclick="switchTab('gaffer')">Gaffer</button>
+          <button class="tab-btn hover:text-white" data-tab="camop" onclick="switchTab('camop')">Cam Op</button>
+          <button class="tab-btn hover:text-white" data-tab="pa" onclick="switchTab('pa')">PA</button>
+        </div>
+      </div>
+
+      <!-- DoP List -->
+      <div id="tab-dop" class="tab-panel divide-y divide-[#161616]">
+        <button onclick="openVideo('VG9WPzafpGU', 'The Saraphines - Growing Bolder')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">The Saraphines - Growing Bolder</span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+        </button>
+        <button onclick="openVideo('pn0APpVjuug', 'Josip Bračić, lutkar iz Jurčičeve')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Josip Bračić, lutkar iz Jurčičeve</span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Documentary · Also Edited <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+        </button>
+        <button onclick="openVideo('oBOVDRyI1aw', 'THX')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">THX</span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film · Also Edited <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+        </button>
+        <div class="w-full py-4 flex items-baseline justify-between gap-4 px-2 -mx-2">
+          <span class="text-sm sm:text-base text-[#b8b8b8]">Adelma von Vay</span>
+          <span class="font-mono text-xs text-[#555555] shrink-0">Documentary · In Production</span>
+        </div>
+        <div class="w-full py-4 flex items-baseline justify-between gap-4 px-2 -mx-2">
+          <span class="text-sm sm:text-base text-[#b8b8b8]">Pofukani zajci</span>
+          <span class="font-mono text-xs text-[#555555] shrink-0">Short Film · In Production</span>
+        </div>
+      </div>
+
+      <!-- Gaffer List -->
+      <div id="tab-gaffer" class="tab-panel hidden divide-y divide-[#161616]">
+        <button onclick="openVideo('spdiNRZk3Ao', &quot;Happy Ol' McWeasel - The Hanging Tree&quot;)" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Happy Ol' McWeasel - The Hanging Tree</span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+        </button>
+        <button onclick="openVideo('dPQXvALlzrw', 'DEMM - Btw, Sploh Nisem Mel Nobene Rože')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">DEMM - Btw, Sploh Nisem Mel Nobene Rože</span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+        </button>
+        <button onclick="openVideo('kqdIqtJxVFU', 'Danes v 80-ih (Kečup)')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Danes v 80-ih (Kečup)</span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+        </button>
+        <button onclick="openVideo('SNIQJ9mK7Lc', 'DEMM - John Lemon')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">DEMM - John Lemon</span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+        </button>
+        <button onclick="openVideo('Oa5dJO5J9tM', 'The Saraphines - Love Again')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">The Saraphines - Love Again</span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+        </button>
+        <button onclick="openVideo('1Ny1mUUlPlw', 'Vraževerje - Rja')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Vraževerje - Rja</span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+        </button>
+        <button onclick="openVideo('5qaPKGhfr80', 'The Saraphines - How Long')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">The Saraphines - How Long</span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+        </button>
+        <button onclick="openVideo('h68cnN_amgc', 'SVŠ (Horse Town Signali)')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">SVŠ (Horse Town Signali)</span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+        </button>
+        <button onclick="openVideo('HK4ZaP4khg0', 'Laiki')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Laiki</span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+        </button>
+        <div class="w-full py-4 flex items-baseline justify-between gap-4 px-2 -mx-2">
+          <span class="text-sm sm:text-base text-[#b8b8b8]">Omen</span>
+          <span class="font-mono text-xs text-[#555555] shrink-0">Short Film · In Production</span>
+        </div>
+      </div>
+
+      <!-- Cam Op List -->
+      <div id="tab-camop" class="tab-panel hidden">
+        <div class="divide-y divide-[#161616]">
+          <button onclick="openVideo('WGEs16g_RZQ', 'SMALL TOWN SKATE DOC')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">SMALL TOWN SKATE DOC</span>
+            <span class="font-mono text-xs text-[#707070] shrink-0">Documentary <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+          </button>
+          <button onclick="openVideo('jwbq7bZyI8o', 'DEMM - Grda navada')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">DEMM - Grda navada</span>
+            <span class="font-mono text-xs text-[#707070] shrink-0">Music Video · Also Edited <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+          </button>
+          <button onclick="openVideo('Z19psJEF-5Q', 'GL010: cRɅVƎ X Flacc - Slovenske železnice')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">GL010: cRɅVƎ X Flacc - Slovenske železnice</span>
+            <span class="font-mono text-xs text-[#707070] shrink-0">DJ Set <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+          </button>
+          <button onclick="openVideo('Hs-YRLlB0Jw', 'GL013: Le Ploum X Agregat Festival')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">GL013: Le Ploum X Agregat Festival</span>
+            <span class="font-mono text-xs text-[#707070] shrink-0">DJ Set <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+          </button>
+        </div>
+
+        <h3 class="mt-8 mb-2 font-mono text-[11px] tracking-[0.2em] uppercase text-[#666666]">Live</h3>
+        <div class="divide-y divide-[#161616]">
+          <div class="w-full py-3.5 flex items-baseline justify-between gap-4 px-2 -mx-2">
+            <span class="text-sm sm:text-base text-[#d4d4d4]">Castle Festival</span>
+            <span class="font-mono text-xs text-[#5e5e5e] shrink-0">2026</span>
+          </div>
+          <div class="w-full py-3.5 flex items-baseline justify-between gap-4 px-2 -mx-2">
+            <span class="text-sm sm:text-base text-[#d4d4d4]">Pivo in cvetje</span>
+            <span class="font-mono text-xs text-[#5e5e5e] shrink-0">2026</span>
+          </div>
+          <div class="w-full py-3.5 flex items-baseline justify-between gap-4 px-2 -mx-2">
+            <span class="text-sm sm:text-base text-[#d4d4d4]">Bijelo Dugme — Doživjeti stotu</span>
+            <span class="font-mono text-xs text-[#5e5e5e] shrink-0">2026</span>
+          </div>
+          <div class="w-full py-3.5 flex items-baseline justify-between gap-4 px-2 -mx-2">
+            <span class="text-sm sm:text-base text-[#d4d4d4]">Dejan Vunjak — 40 let Brendijeve glasbe</span>
+            <span class="font-mono text-xs text-[#5e5e5e] shrink-0">2026</span>
+          </div>
+          <div class="w-full py-3.5 flex items-baseline justify-between gap-4 px-2 -mx-2">
+            <span class="text-sm sm:text-base text-[#d4d4d4]">Sokijevih 130 bobnarjev</span>
+            <span class="font-mono text-xs text-[#5e5e5e] shrink-0">2024</span>
+          </div>
+          <div class="w-full py-3.5 flex items-baseline justify-between gap-4 px-2 -mx-2">
+            <span class="text-sm sm:text-base text-[#d4d4d4]">EYOF Maribor</span>
+            <span class="font-mono text-xs text-[#5e5e5e] shrink-0">2023</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PA List -->
+      <div id="tab-pa" class="tab-panel hidden divide-y divide-[#161616]">
+        <button onclick="openVideo('vViOvvPFwJs', 'Alo!Stari - Nea gusi')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Alo!Stari - Nea gusi</span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+        </button>
+        <button onclick="openVideo('66TU59wUSAc', 'RANR - Vse si ti')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">RANR - Vse si ti</span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+        </button>
+        <button onclick="openVideo('2_x8poPcf8A', 'Regen - Youth')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Regen - Youth</span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline opacity-0 group-hover:opacity-100 transition-opacity text-white ml-2">Watch →</span></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 03 About -->
+    <section id="about" class="max-w-5xl mx-auto px-6 pb-24 md:pb-32 scroll-mt-20">
+      <div class="flex items-baseline gap-3 mb-10 border-b border-[#1c1c1c] pb-4">
+        <span class="font-mono text-xs text-[#666666]">03</span>
+        <h2 class="font-mono text-xs tracking-[0.2em] uppercase text-[#d4d4d4]">About</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-14 items-center">
+        <div class="md:col-span-5 max-w-sm mx-auto md:mx-0 w-full">
+          <div class="relative aspect-[4/5] w-full overflow-hidden bg-[#121212] border border-[#1f1f1f]">
+            <img
+              src="about.jpg"
+              alt="Adnan Salkić on set"
+              draggable="false"
+              class="w-full h-full object-cover object-[47%_46%] scale-[1.3] origin-[47%_46%] pointer-events-none select-none"
+            >
+          </div>
+        </div>
+
+        <div class="md:col-span-7 text-center md:text-left">
+          <p class="text-lg sm:text-xl md:text-2xl text-[#e8e8e8] leading-relaxed font-normal max-w-xl mx-auto md:mx-0">
+            I'm Adnan — a DoP and gaffer from Slovenia. I shoot and light music videos, short films, documentaries, and live shows.
+          </p>
+
+          <div class="mt-12 flex flex-col items-center md:items-start gap-2.5">
+            <span class="font-mono text-[11px] tracking-[0.2em] uppercase text-[#6e6e6e]">
+              For bookings
+            </span>
+            <a
+              href="mailto:hello@adnanvisuals.com"
+              class="inline-block font-mono text-sm sm:text-base text-white border-b border-[#444444] hover:border-white pb-1 transition-colors"
+            >
+              hello@adnanvisuals.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="border-t border-[#1a1a1a] py-10 px-6">
+    <div class="max-w-5xl mx-auto flex flex-col items-center gap-4 text-center">
+      <div class="flex items-center gap-6 font-mono text-xs tracking-[0.14em] uppercase text-[#8a8a8a]">
+        <a href="mailto:hello@adnanvisuals.com" class="hover:text-white transition-colors">Email</a>
+        <span class="text-[#333333]">/</span>
+        <a href="https://instagram.com/adnanvisuals" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Instagram</a>
+      </div>
+      <p class="font-mono text-[11px] text-[#555555]">© 2026 Adnan Salkić</p>
     </div>
+  </footer>
 
-    <!-- Portfolio Data & Lightbox Interaction Script -->
-    <script>
-        // Project catalog organized by category
-        const portfolioData = {
-            dop: [
-                { title: "The Saraphines - Growing Bolder", youtubeId: "VG9WPzafpGU", tags: ["Music Video"] },
-                { title: "Josip Bračić, lutkar iz Jurčičeve", youtubeId: "pn0APpVjuug", tags: ["Documentary", "Also Edited"] },
-                { title: "THX", youtubeId: "oBOVDRyI1aw", tags: ["Short Film", "Also Edited"] },
-                { title: "Adelma von Vay", youtubeId: null, tags: ["Documentary"], inProduction: true },
-                { title: "Pofukani zajci", youtubeId: null, tags: ["Short Film"], inProduction: true }
-            ],
-            gaffer: [
-                { title: "Happy Ol' McWeasel - The Hanging Tree", youtubeId: "spdiNRZk3Ao", tags: ["Music Video"] },
-                { title: "DEMM - Btw, Sploh Nisem Mel Nobene Rože", youtubeId: "dPQXvALlzrw", tags: ["Music Video"] },
-                { title: "Danes v 80-ih (Kečup)", youtubeId: "kqdIqtJxVFU", tags: ["Short Film"] },
-                { title: "DEMM - John Lemon", youtubeId: "SNIQJ9mK7Lc", tags: ["Music Video"] },
-                { title: "The Saraphines - Love Again", youtubeId: "Oa5dJO5J9tM", tags: ["Music Video"] },
-                { title: "Vraževerje - Rja", youtubeId: "1Ny1mUUlPlw", tags: ["Music Video"] },
-                { title: "The Saraphines - How Long", youtubeId: "5qaPKGhfr80", tags: ["Music Video"] },
-                { title: "SVŠ (Horse Town Signali)", youtubeId: "h68cnN_amgc", tags: ["Short Film"] },
-                { title: "Laiki", youtubeId: "HK4ZaP4khg0", tags: ["Short Film", "Trailer"] },
-                { title: "Omen", youtubeId: null, tags: ["Short Film"], inProduction: true }
-            ],
-            "camera-op": [
-                { title: "SMALL TOWN SKATE DOC", youtubeId: "WGEs16g_RZQ", tags: ["Documentary"] },
-                { title: "DEMM - Grda navada", youtubeId: "jwbq7bZyI8o", tags: ["Music Video", "Also Edited"] }
-            ],
-            pa: [
-                { title: "Alo!Stari - Nea gusi", youtubeId: "vViOvvPFwJs", tags: ["Music Video"] },
-                { title: "RANR - Vse si ti", youtubeId: "66TU59wUSAc", tags: ["Music Video"] },
-                { title: "Regen - Youth", youtubeId: "2_x8poPcf8A", tags: ["Music Video"] }
-            ]
-        };
+  <!-- Video Lightbox Modal -->
+  <div id="video-modal" class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8" onclick="closeVideo(event)">
+    <div class="w-full max-w-5xl" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between mb-3">
+        <p id="video-title" class="font-mono text-xs text-[#cfcfcf] truncate pr-4"></p>
+        <button onclick="closeVideo()" class="font-mono text-xs tracking-[0.15em] uppercase text-[#888888] hover:text-white transition-colors shrink-0">
+          Close [Esc]
+        </button>
+      </div>
+      <div class="relative aspect-video w-full bg-black border border-[#222222]">
+        <iframe id="video-iframe" class="w-full h-full" src="" title="Project video" frameborder="0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
 
-        /**
-         * Renders tag badges for a project card or lightbox footer.
-         */
-        function renderTags(tags) {
-            return tags.map(tag => `
-                <span class="font-mono-tech text-[10px] border border-[#1C1C1C] text-[#A3A3A3] px-2.5 py-0.5 rounded whitespace-nowrap">
-                    ${tag}
-                </span>
-            `).join("");
-        }
+  <script>
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tab === tabName);
+      });
+      document.querySelectorAll('.tab-panel').forEach(panel => {
+        panel.classList.toggle('hidden', panel.id !== `tab-${tabName}`);
+      });
+    }
 
-        /**
-         * Builds the HTML for a single 16:9 project card.
-         */
-        function createProjectCard(project) {
-            if (project.inProduction || !project.youtubeId) {
-                return `
-                    <article class="flex flex-col gap-3.5">
-                        <div class="w-full aspect-video bg-[#0D0D0D] border border-[#1C1C1C] rounded-lg flex flex-col items-center justify-center p-4 text-center">
-                            <span class="font-mono-tech text-[#666666] text-xs font-medium">In Production</span>
-                        </div>
-                        <div class="flex flex-wrap items-center justify-between gap-2">
-                            <h3 class="text-base sm:text-lg font-medium text-[#FFFFFF]">${project.title}</h3>
-                            <div class="flex flex-wrap gap-1.5">${renderTags(project.tags)}</div>
-                        </div>
-                    </article>
-                `;
-            }
+    function openVideo(youtubeId, title) {
+      const modal = document.getElementById('video-modal');
+      const iframe = document.getElementById('video-iframe');
+      const titleEl = document.getElementById('video-title');
+      titleEl.textContent = title;
+      iframe.src = `https://www.youtube-nocookie.com/embed/${youtubeId}?autoplay=1&rel=0&modestbranding=1`;
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
 
-            const thumbUrl = `https://img.youtube.com/vi/${project.youtubeId}/hqdefault.jpg`;
+    function closeVideo() {
+      const modal = document.getElementById('video-modal');
+      const iframe = document.getElementById('video-iframe');
+      iframe.src = '';
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
 
-            return `
-                <article class="video-card group flex flex-col gap-3.5 cursor-pointer" data-yt="${project.youtubeId}" data-title="${project.title.replace(/"/g, '&quot;')}" data-tags='${JSON.stringify(project.tags)}' tabindex="0" role="button" aria-label="Play ${project.title.replace(/"/g, '&quot;')}">
-                    <div class="video-card-frame w-full aspect-video bg-[#0D0D0D] relative rounded-lg overflow-hidden">
-                        <img src="${thumbUrl}" alt="${project.title.replace(/"/g, '&quot;')}" loading="lazy" class="video-thumb w-full h-full object-cover opacity-85 transition-all duration-500" onerror="this.style.display='none'">
-                        <!-- Cinematic Dark Gradient Overlay -->
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/10"></div>
-                        <!-- Centered Minimalist Play Button -->
-                        <div class="absolute inset-0 flex items-center justify-center">
-                            <div class="play-circle w-14 h-14 rounded-full border border-white/35 bg-black/55 backdrop-blur-sm text-white flex items-center justify-center transition-all duration-300">
-                                <svg class="w-5 h-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                                    <path d="M8 5.14v14l11-7-11-7z" />
-                                </svg>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="flex flex-wrap items-center justify-between gap-2">
-                        <h3 class="text-base sm:text-lg font-medium text-[#FFFFFF] group-hover:text-[#A3A3A3] transition-colors duration-200">${project.title}</h3>
-                        <div class="flex flex-wrap gap-1.5">${renderTags(project.tags)}</div>
-                    </div>
-                </article>
-            `;
-        }
-
-        // Populate all four grids
-        Object.entries(portfolioData).forEach(([sectionKey, projects]) => {
-            const container = document.getElementById(`grid-${sectionKey}`);
-            if (container) {
-                container.innerHTML = projects.map(createProjectCard).join("");
-            }
-        });
-
-        // Lightbox Modal Controls
-        const lightbox = document.getElementById("video-lightbox");
-        const lightboxIframe = document.getElementById("lightbox-iframe");
-        const lightboxTitle = document.getElementById("lightbox-title");
-        const lightboxTags = document.getElementById("lightbox-tags");
-        const lightboxClose = document.getElementById("lightbox-close");
-
-        function openLightbox(youtubeId, title, tags) {
-            try {
-                lightboxIframe.src = `https://www.youtube.com/embed/${youtubeId}?autoplay=1&rel=0`;
-                lightboxTitle.textContent = title;
-                lightboxTags.innerHTML = renderTags(tags);
-                lightbox.classList.add("is-open");
-                document.body.style.overflow = "hidden";
-            } catch (err) {
-                console.error("Failed to open video lightbox:", err);
-            }
-        }
-
-        function closeLightbox() {
-            lightbox.classList.remove("is-open");
-            lightboxIframe.src = "";
-            document.body.style.overflow = "";
-        }
-
-        // Delegate click & keyboard activation for all video cards
-        document.addEventListener("click", (e) => {
-            const card = e.target.closest(".video-card");
-            if (card) {
-                const ytId = card.dataset.yt;
-                const title = card.dataset.title;
-                const tags = JSON.parse(card.dataset.tags || "[]");
-                openLightbox(ytId, title, tags);
-            }
-        });
-
-        document.addEventListener("keydown", (e) => {
-            if (e.key === "Escape" && lightbox.classList.contains("is-open")) {
-                closeLightbox();
-                return;
-            }
-            if ((e.key === "Enter" || e.key === " ") && document.activeElement.classList.contains("video-card")) {
-                e.preventDefault();
-                const card = document.activeElement;
-                openLightbox(card.dataset.yt, card.dataset.title, JSON.parse(card.dataset.tags || "[]"));
-            }
-        });
-
-        lightboxClose.addEventListener("click", closeLightbox);
-
-        // Close on backdrop click
-        lightbox.addEventListener("click", (e) => {
-            if (e.target === lightbox) {
-                closeLightbox();
-            }
-        });
-    </script>
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeVideo();
+    });
+  </script>
 </body>
 </html>
