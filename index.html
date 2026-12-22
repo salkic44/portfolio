@@ -77,7 +77,7 @@
     html, body {
       background-color: #080808;
       color: #f4f4f4;
-      overflow-x: hidden;
+      overflow-x: clip;
     }
 
     /* Subtle film grain overlay */
@@ -120,15 +120,7 @@
       box-shadow: 0 0 10px rgba(255, 255, 255, 0.55), 0 0 20px rgba(255, 255, 255, 0.2);
     }
 
-    /* Subtle hover glow for play triangle & booking email */
-    .row-play {
-      transition: color 0.2s ease, text-shadow 0.2s ease;
-    }
-    .group:hover .row-play {
-      color: #ffffff;
-      text-shadow: 0 0 10px rgba(255, 255, 255, 0.65);
-    }
-
+    /* Subtle hover glow for booking email */
     .email-glow {
       transition: color 0.2s ease, border-color 0.2s ease, text-shadow 0.2s ease;
     }
@@ -253,90 +245,185 @@
 
       <!-- DoP List -->
       <div id="tab-dop" class="tab-panel divide-y divide-[#161616]">
-        <button onclick="openVideo('VG9WPzafpGU', 'The Saraphines - Growing Bolder')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">The Saraphines - Growing Bolder</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+        <button onclick="openVideo('VG9WPzafpGU', 'The Saraphines - Growing Bolder')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+              <img src="https://img.youtube.com/vi/VG9WPzafpGU/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+            </div>
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">The Saraphines - Growing Bolder</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Music Video</span>
         </button>
-        <button onclick="openVideo('pn0APpVjuug', 'Josip Bračić, lutkar iz Jurčičeve')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Josip Bračić, lutkar iz Jurčičeve</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Documentary <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+        <button onclick="openVideo('pn0APpVjuug', 'Josip Bračić, lutkar iz Jurčičeve')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+              <img src="https://img.youtube.com/vi/pn0APpVjuug/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+            </div>
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">Josip Bračić, lutkar iz Jurčičeve</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Documentary</span>
         </button>
-        <button onclick="openVideo('oBOVDRyI1aw', 'THX')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">THX</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+        <button onclick="openVideo('oBOVDRyI1aw', 'THX')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+              <img src="https://img.youtube.com/vi/oBOVDRyI1aw/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+            </div>
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">THX</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Short Film</span>
         </button>
-        <div class="w-full py-4 flex items-baseline justify-between gap-4 px-2 -mx-2">
-          <span class="text-sm sm:text-base text-[#b8b8b8]">Adelma von Vay</span>
-          <span class="font-mono text-xs text-[#555555] shrink-0">Documentary · In Production</span>
+        <div class="w-full py-3.5 flex items-center justify-between gap-4 px-2 -mx-2">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 bg-[#0e0e0e] border border-[#1c1c1c] flex items-center justify-center select-none">
+              <span class="font-mono text-[9px] tracking-[0.15em] uppercase text-[#4a4a4a]">WIP</span>
+            </div>
+            <span class="text-sm sm:text-base text-[#b8b8b8] truncate">Adelma von Vay</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#555555] shrink-0">Documentary · In Production</span>
         </div>
-        <div class="w-full py-4 flex items-baseline justify-between gap-4 px-2 -mx-2">
-          <span class="text-sm sm:text-base text-[#b8b8b8]">Pofukani zajci</span>
-          <span class="font-mono text-xs text-[#555555] shrink-0">Short Film · In Production</span>
+        <div class="w-full py-3.5 flex items-center justify-between gap-4 px-2 -mx-2">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 bg-[#0e0e0e] border border-[#1c1c1c] flex items-center justify-center select-none">
+              <span class="font-mono text-[9px] tracking-[0.15em] uppercase text-[#4a4a4a]">WIP</span>
+            </div>
+            <span class="text-sm sm:text-base text-[#b8b8b8] truncate">Pofukani zajci</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#555555] shrink-0">Short Film · In Production</span>
         </div>
       </div>
 
       <!-- Gaffer List -->
       <div id="tab-gaffer" class="tab-panel hidden divide-y divide-[#161616]">
-        <button onclick="openVideo('spdiNRZk3Ao', &quot;Happy Ol' McWeasel - The Hanging Tree&quot;)" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Happy Ol' McWeasel - The Hanging Tree</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+        <button onclick="openVideo('spdiNRZk3Ao', &quot;Happy Ol' McWeasel - The Hanging Tree&quot;)" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+              <img src="https://img.youtube.com/vi/spdiNRZk3Ao/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+            </div>
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">Happy Ol' McWeasel - The Hanging Tree</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Music Video</span>
         </button>
-        <button onclick="openVideo('dPQXvALlzrw', 'DEMM - Btw, Sploh Nisem Mel Nobene Rože')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">DEMM - Btw, Sploh Nisem Mel Nobene Rože</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+        <button onclick="openVideo('dPQXvALlzrw', 'DEMM - Btw, Sploh Nisem Mel Nobene Rože')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+              <img src="https://img.youtube.com/vi/dPQXvALlzrw/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+            </div>
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">DEMM - Btw, Sploh Nisem Mel Nobene Rože</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Music Video</span>
         </button>
-        <button onclick="openVideo('kqdIqtJxVFU', 'Danes v 80-ih (Kečup)')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Danes v 80-ih (Kečup)</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+        <button onclick="openVideo('kqdIqtJxVFU', 'Danes v 80-ih (Kečup)')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+              <img src="https://img.youtube.com/vi/kqdIqtJxVFU/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+            </div>
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">Danes v 80-ih (Kečup)</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Short Film</span>
         </button>
-        <button onclick="openVideo('SNIQJ9mK7Lc', 'DEMM - John Lemon')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">DEMM - John Lemon</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+        <button onclick="openVideo('SNIQJ9mK7Lc', 'DEMM - John Lemon')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+              <img src="https://img.youtube.com/vi/SNIQJ9mK7Lc/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+            </div>
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">DEMM - John Lemon</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Music Video</span>
         </button>
-        <button onclick="openVideo('Oa5dJO5J9tM', 'The Saraphines - Love Again')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">The Saraphines - Love Again</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+        <button onclick="openVideo('Oa5dJO5J9tM', 'The Saraphines - Love Again')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+              <img src="https://img.youtube.com/vi/Oa5dJO5J9tM/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+            </div>
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">The Saraphines - Love Again</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Music Video</span>
         </button>
-        <button onclick="openVideo('1Ny1mUUlPlw', 'Vraževerje - Rja')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Vraževerje - Rja</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+        <button onclick="openVideo('1Ny1mUUlPlw', 'Vraževerje - Rja')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+              <img src="https://img.youtube.com/vi/1Ny1mUUlPlw/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+            </div>
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">Vraževerje - Rja</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Music Video</span>
         </button>
-        <button onclick="openVideo('5qaPKGhfr80', 'The Saraphines - How Long')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">The Saraphines - How Long</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+        <button onclick="openVideo('5qaPKGhfr80', 'The Saraphines - How Long')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+              <img src="https://img.youtube.com/vi/5qaPKGhfr80/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+            </div>
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">The Saraphines - How Long</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Music Video</span>
         </button>
-        <button onclick="openVideo('h68cnN_amgc', 'SVŠ (Horse Town Signali)')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">SVŠ (Horse Town Signali)</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+        <button onclick="openVideo('h68cnN_amgc', 'SVŠ (Horse Town Signali)')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+              <img src="https://img.youtube.com/vi/h68cnN_amgc/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+            </div>
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">SVŠ (Horse Town Signali)</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Short Film</span>
         </button>
-        <button onclick="openVideo('HK4ZaP4khg0', 'Laiki')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Laiki</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+        <button onclick="openVideo('HK4ZaP4khg0', 'Laiki')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+              <img src="https://img.youtube.com/vi/HK4ZaP4khg0/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+            </div>
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">Laiki</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Short Film</span>
         </button>
-        <div class="w-full py-4 flex items-baseline justify-between gap-4 px-2 -mx-2">
-          <span class="text-sm sm:text-base text-[#b8b8b8]">Omen</span>
-          <span class="font-mono text-xs text-[#555555] shrink-0">Short Film · In Production</span>
+        <div class="w-full py-3.5 flex items-center justify-between gap-4 px-2 -mx-2">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 bg-[#0e0e0e] border border-[#1c1c1c] flex items-center justify-center select-none">
+              <span class="font-mono text-[9px] tracking-[0.15em] uppercase text-[#4a4a4a]">WIP</span>
+            </div>
+            <span class="text-sm sm:text-base text-[#b8b8b8] truncate">Omen</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#555555] shrink-0">Short Film · In Production</span>
         </div>
       </div>
 
       <!-- Cam Op List -->
       <div id="tab-camop" class="tab-panel hidden">
         <div class="divide-y divide-[#161616]">
-          <button onclick="openVideo('WGEs16g_RZQ', 'SMALL TOWN SKATE DOC')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">SMALL TOWN SKATE DOC</span>
-            <span class="font-mono text-xs text-[#707070] shrink-0">Documentary <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+          <button onclick="openVideo('WGEs16g_RZQ', 'SMALL TOWN SKATE DOC')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+            <div class="flex items-center gap-4 min-w-0">
+              <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+                <img src="https://img.youtube.com/vi/WGEs16g_RZQ/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+              </div>
+              <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">SMALL TOWN SKATE DOC</span>
+            </div>
+            <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Documentary</span>
           </button>
-          <button onclick="openVideo('jwbq7bZyI8o', 'DEMM - Grda navada')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">DEMM - Grda navada</span>
-            <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+          <button onclick="openVideo('jwbq7bZyI8o', 'DEMM - Grda navada')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+            <div class="flex items-center gap-4 min-w-0">
+              <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+                <img src="https://img.youtube.com/vi/jwbq7bZyI8o/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+              </div>
+              <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">DEMM - Grda navada</span>
+            </div>
+            <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Music Video</span>
           </button>
-          <button onclick="openVideo('Z19psJEF-5Q', 'GL010: cRɅVƎ X Flacc - Slovenske železnice')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">GL010: cRɅVƎ X Flacc - Slovenske železnice</span>
-            <span class="font-mono text-xs text-[#707070] shrink-0">DJ Set <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+          <button onclick="openVideo('Z19psJEF-5Q', 'GL010: cRɅVƎ X Flacc - Slovenske železnice')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+            <div class="flex items-center gap-4 min-w-0">
+              <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+                <img src="https://img.youtube.com/vi/Z19psJEF-5Q/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+              </div>
+              <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">GL010: cRɅVƎ X Flacc - Slovenske železnice</span>
+            </div>
+            <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">DJ Set</span>
           </button>
-          <button onclick="openVideo('Hs-YRLlB0Jw', 'GL013: Le Ploum X Agregat Festival')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">GL013: Le Ploum X Agregat Festival</span>
-            <span class="font-mono text-xs text-[#707070] shrink-0">DJ Set <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+          <button onclick="openVideo('Hs-YRLlB0Jw', 'GL013: Le Ploum X Agregat Festival')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+            <div class="flex items-center gap-4 min-w-0">
+              <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+                <img src="https://img.youtube.com/vi/Hs-YRLlB0Jw/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+              </div>
+              <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">GL013: Le Ploum X Agregat Festival</span>
+            </div>
+            <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">DJ Set</span>
           </button>
         </div>
 
@@ -371,17 +458,32 @@
 
       <!-- PA List -->
       <div id="tab-pa" class="tab-panel hidden divide-y divide-[#161616]">
-        <button onclick="openVideo('vViOvvPFwJs', 'Alo!Stari - Nea gusi')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Alo!Stari - Nea gusi</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+        <button onclick="openVideo('vViOvvPFwJs', 'Alo!Stari - Nea gusi')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+              <img src="https://img.youtube.com/vi/vViOvvPFwJs/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+            </div>
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">Alo!Stari - Nea gusi</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Music Video</span>
         </button>
-        <button onclick="openVideo('66TU59wUSAc', 'RANR - Vse si ti')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">RANR - Vse si ti</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+        <button onclick="openVideo('66TU59wUSAc', 'RANR - Vse si ti')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+              <img src="https://img.youtube.com/vi/66TU59wUSAc/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+            </div>
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">RANR - Vse si ti</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Music Video</span>
         </button>
-        <button onclick="openVideo('2_x8poPcf8A', 'Regen - Youth')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
-          <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Regen - Youth</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
+        <button onclick="openVideo('2_x8poPcf8A', 'Regen - Youth')" class="w-full py-3.5 flex items-center justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
+          <div class="flex items-center gap-4 min-w-0">
+            <div class="w-20 sm:w-24 aspect-video shrink-0 overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+              <img src="https://img.youtube.com/vi/2_x8poPcf8A/mqdefault.jpg" alt="" draggable="false" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 pointer-events-none">
+            </div>
+            <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white truncate">Regen - Youth</span>
+          </div>
+          <span class="font-mono text-[11px] sm:text-xs text-[#707070] shrink-0">Music Video</span>
         </button>
       </div>
     </section>
