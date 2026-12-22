@@ -23,8 +23,9 @@
   <meta name="twitter:description" content="Director of Photography, Gaffer & Camera Operator based in Slovenia.">
   <meta name="twitter:image" content="https://adnanvisuals.com/preview.jpg">
 
-  <!-- Favicon (inline AS monogram) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080808'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f5f5f5' font-family='sans-serif' font-weight='700' font-size='28' letter-spacing='-1'%3EAS%3C/text%3E%3C/svg%3E">
+  <!-- Favicon (PNG for Google Search & mobile) -->
+  <link rel="icon" type="image/png" href="https://adnanvisuals.com/favicon.png">
+  <link rel="apple-touch-icon" href="https://adnanvisuals.com/favicon.png">
 
   <!-- JSON-LD Person Schema -->
   <script type="application/ld+json">
@@ -91,12 +92,16 @@
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
     }
 
-    /* Subtle radial atmospheric glow behind hero */
+    /* Enhanced radial atmospheric glow behind hero */
     .hero-glow {
-      background: radial-gradient(ellipse 60% 55% at 50% 45%, rgba(255, 255, 255, 0.055) 0%, rgba(8, 8, 8, 0) 75%);
+      background: radial-gradient(ellipse 65% 60% at 50% 45%, rgba(255, 255, 255, 0.11) 0%, rgba(8, 8, 8, 0) 72%);
     }
 
-    /* Tab transition */
+    .hero-name-glow {
+      text-shadow: 0 0 28px rgba(255, 255, 255, 0.22), 0 0 60px rgba(255, 255, 255, 0.08);
+    }
+
+    /* Tab transition & subtle active underline glow */
     .tab-btn {
       position: relative;
       transition: color 0.2s ease;
@@ -112,14 +117,31 @@
       bottom: -6px;
       height: 1px;
       background-color: #ffffff;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.55), 0 0 20px rgba(255, 255, 255, 0.2);
+    }
+
+    /* Subtle hover glow for play triangle & booking email */
+    .row-play {
+      transition: color 0.2s ease, text-shadow 0.2s ease;
+    }
+    .group:hover .row-play {
+      color: #ffffff;
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.65);
+    }
+
+    .email-glow {
+      transition: color 0.2s ease, border-color 0.2s ease, text-shadow 0.2s ease;
+    }
+    .email-glow:hover {
+      text-shadow: 0 0 16px rgba(255, 255, 255, 0.45);
     }
   </style>
 </head>
-<body class="font-sans antialiased selection:bg-white selection:text-black">
+<body class="font-sans antialiased selection:bg-[#2a2a2a] selection:text-white">
   <div class="grain-overlay" aria-hidden="true"></div>
 
   <!-- Sticky Minimal Nav -->
-  <header class="sticky top-0 z-40 w-full bg-[#080808]/85 backdrop-blur-md border-b border-[#1a1a1a]">
+  <header class="sticky top-0 z-40 w-full bg-[#080808]/85 backdrop-blur-md border-b border-[#1a1a1a] select-none">
     <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
       <a href="#top" class="font-mono text-xs tracking-[0.22em] uppercase text-white hover:opacity-75 transition-opacity">
         ADNAN SALKIĆ
@@ -135,7 +157,7 @@
     <!-- Tightened Hero Header (reveals Featured Work immediately) -->
     <section class="relative w-full hero-glow pt-20 pb-14 md:pt-28 md:pb-20 px-6 text-center">
       <div class="max-w-3xl mx-auto flex flex-col items-center">
-        <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-[-0.03em] text-white leading-[1.05]">
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-[-0.03em] text-white leading-[1.05] hero-name-glow">
           ADNAN SALKIĆ
         </h1>
         <p class="mt-3 md:mt-4 text-base sm:text-lg md:text-xl text-[#b5b5b5] font-normal tracking-[-0.01em]">
@@ -149,7 +171,7 @@
 
     <!-- 01 Featured Work -->
     <section id="work" class="max-w-5xl mx-auto px-6 pt-6 pb-20 md:pb-28 scroll-mt-20">
-      <div class="flex items-baseline gap-3 mb-8 border-b border-[#1c1c1c] pb-4">
+      <div class="flex items-baseline gap-3 mb-8 border-b border-[#1c1c1c] pb-4 select-none">
         <span class="font-mono text-xs text-[#666666]">01</span>
         <h2 class="font-mono text-xs tracking-[0.2em] uppercase text-[#d4d4d4]">Featured Work</h2>
       </div>
@@ -157,8 +179,8 @@
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
         <!-- Card 1 -->
         <button onclick="openVideo('spdiNRZk3Ao', &quot;Happy Ol' McWeasel - The Hanging Tree&quot;)" class="group text-left focus:outline-none">
-          <div class="relative aspect-video w-full overflow-hidden bg-[#121212] border border-[#1f1f1f]">
-            <img src="https://img.youtube.com/vi/spdiNRZk3Ao/hqdefault.jpg" alt="Happy Ol' McWeasel - The Hanging Tree" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+          <div class="relative aspect-video w-full overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+            <img src="https://img.youtube.com/vi/spdiNRZk3Ao/hqdefault.jpg" alt="Happy Ol' McWeasel - The Hanging Tree" draggable="false" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100 pointer-events-none">
             <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
           </div>
           <div class="mt-3 flex items-baseline justify-between gap-4">
@@ -171,8 +193,8 @@
 
         <!-- Card 2 -->
         <button onclick="openVideo('dPQXvALlzrw', 'DEMM - Btw, Sploh Nisem Mel Nobene Rože')" class="group text-left focus:outline-none">
-          <div class="relative aspect-video w-full overflow-hidden bg-[#121212] border border-[#1f1f1f]">
-            <img src="https://img.youtube.com/vi/dPQXvALlzrw/hqdefault.jpg" alt="DEMM - Btw, Sploh Nisem Mel Nobene Rože" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+          <div class="relative aspect-video w-full overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+            <img src="https://img.youtube.com/vi/dPQXvALlzrw/hqdefault.jpg" alt="DEMM - Btw, Sploh Nisem Mel Nobene Rože" draggable="false" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100 pointer-events-none">
             <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
           </div>
           <div class="mt-3 flex items-baseline justify-between gap-4">
@@ -185,8 +207,8 @@
 
         <!-- Card 3 -->
         <button onclick="openVideo('kqdIqtJxVFU', 'Danes v 80-ih (Kečup)')" class="group text-left focus:outline-none">
-          <div class="relative aspect-video w-full overflow-hidden bg-[#121212] border border-[#1f1f1f]">
-            <img src="https://img.youtube.com/vi/kqdIqtJxVFU/hqdefault.jpg" alt="Danes v 80-ih (Kečup)" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+          <div class="relative aspect-video w-full overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+            <img src="https://img.youtube.com/vi/kqdIqtJxVFU/hqdefault.jpg" alt="Danes v 80-ih (Kečup)" draggable="false" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100 pointer-events-none">
             <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
           </div>
           <div class="mt-3 flex items-baseline justify-between gap-4">
@@ -199,8 +221,8 @@
 
         <!-- Card 4 -->
         <button onclick="openVideo('VG9WPzafpGU', 'The Saraphines - Growing Bolder')" class="group text-left focus:outline-none">
-          <div class="relative aspect-video w-full overflow-hidden bg-[#121212] border border-[#1f1f1f]">
-            <img src="https://img.youtube.com/vi/VG9WPzafpGU/hqdefault.jpg" alt="The Saraphines - Growing Bolder" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+          <div class="relative aspect-video w-full overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
+            <img src="https://img.youtube.com/vi/VG9WPzafpGU/hqdefault.jpg" alt="The Saraphines - Growing Bolder" draggable="false" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100 pointer-events-none">
             <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
           </div>
           <div class="mt-3 flex items-baseline justify-between gap-4">
@@ -215,7 +237,7 @@
 
     <!-- 02 All Work -->
     <section class="max-w-5xl mx-auto px-6 pb-24 md:pb-32">
-      <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-5 mb-8 border-b border-[#1c1c1c] pb-4">
+      <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-5 mb-8 border-b border-[#1c1c1c] pb-4 select-none">
         <div class="flex items-baseline gap-3">
           <span class="font-mono text-xs text-[#666666]">02</span>
           <h2 class="font-mono text-xs tracking-[0.2em] uppercase text-[#d4d4d4]">All Work</h2>
@@ -233,15 +255,15 @@
       <div id="tab-dop" class="tab-panel divide-y divide-[#161616]">
         <button onclick="openVideo('VG9WPzafpGU', 'The Saraphines - Growing Bolder')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
           <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">The Saraphines - Growing Bolder</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
         </button>
         <button onclick="openVideo('pn0APpVjuug', 'Josip Bračić, lutkar iz Jurčičeve')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
           <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Josip Bračić, lutkar iz Jurčičeve</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Documentary · Also Edited <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Documentary <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
         </button>
         <button onclick="openVideo('oBOVDRyI1aw', 'THX')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
           <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">THX</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film · Also Edited <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
         </button>
         <div class="w-full py-4 flex items-baseline justify-between gap-4 px-2 -mx-2">
           <span class="text-sm sm:text-base text-[#b8b8b8]">Adelma von Vay</span>
@@ -257,39 +279,39 @@
       <div id="tab-gaffer" class="tab-panel hidden divide-y divide-[#161616]">
         <button onclick="openVideo('spdiNRZk3Ao', &quot;Happy Ol' McWeasel - The Hanging Tree&quot;)" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
           <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Happy Ol' McWeasel - The Hanging Tree</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
         </button>
         <button onclick="openVideo('dPQXvALlzrw', 'DEMM - Btw, Sploh Nisem Mel Nobene Rože')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
           <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">DEMM - Btw, Sploh Nisem Mel Nobene Rože</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
         </button>
         <button onclick="openVideo('kqdIqtJxVFU', 'Danes v 80-ih (Kečup)')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
           <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Danes v 80-ih (Kečup)</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
         </button>
         <button onclick="openVideo('SNIQJ9mK7Lc', 'DEMM - John Lemon')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
           <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">DEMM - John Lemon</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
         </button>
         <button onclick="openVideo('Oa5dJO5J9tM', 'The Saraphines - Love Again')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
           <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">The Saraphines - Love Again</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
         </button>
         <button onclick="openVideo('1Ny1mUUlPlw', 'Vraževerje - Rja')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
           <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Vraževerje - Rja</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
         </button>
         <button onclick="openVideo('5qaPKGhfr80', 'The Saraphines - How Long')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
           <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">The Saraphines - How Long</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
         </button>
         <button onclick="openVideo('h68cnN_amgc', 'SVŠ (Horse Town Signali)')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
           <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">SVŠ (Horse Town Signali)</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
         </button>
         <button onclick="openVideo('HK4ZaP4khg0', 'Laiki')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
           <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Laiki</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Short Film <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
         </button>
         <div class="w-full py-4 flex items-baseline justify-between gap-4 px-2 -mx-2">
           <span class="text-sm sm:text-base text-[#b8b8b8]">Omen</span>
@@ -302,23 +324,23 @@
         <div class="divide-y divide-[#161616]">
           <button onclick="openVideo('WGEs16g_RZQ', 'SMALL TOWN SKATE DOC')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
             <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">SMALL TOWN SKATE DOC</span>
-            <span class="font-mono text-xs text-[#707070] shrink-0">Documentary <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+            <span class="font-mono text-xs text-[#707070] shrink-0">Documentary <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
           </button>
           <button onclick="openVideo('jwbq7bZyI8o', 'DEMM - Grda navada')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
             <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">DEMM - Grda navada</span>
-            <span class="font-mono text-xs text-[#707070] shrink-0">Music Video · Also Edited <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+            <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
           </button>
           <button onclick="openVideo('Z19psJEF-5Q', 'GL010: cRɅVƎ X Flacc - Slovenske železnice')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
             <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">GL010: cRɅVƎ X Flacc - Slovenske železnice</span>
-            <span class="font-mono text-xs text-[#707070] shrink-0">DJ Set <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+            <span class="font-mono text-xs text-[#707070] shrink-0">DJ Set <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
           </button>
           <button onclick="openVideo('Hs-YRLlB0Jw', 'GL013: Le Ploum X Agregat Festival')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
             <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">GL013: Le Ploum X Agregat Festival</span>
-            <span class="font-mono text-xs text-[#707070] shrink-0">DJ Set <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+            <span class="font-mono text-xs text-[#707070] shrink-0">DJ Set <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
           </button>
         </div>
 
-        <h3 class="mt-8 mb-2 font-mono text-[11px] tracking-[0.2em] uppercase text-[#666666]">Live</h3>
+        <h3 class="mt-8 mb-2 font-mono text-[11px] tracking-[0.2em] uppercase text-[#666666] select-none">Live</h3>
         <div class="divide-y divide-[#161616]">
           <div class="w-full py-3.5 flex items-baseline justify-between gap-4 px-2 -mx-2">
             <span class="text-sm sm:text-base text-[#d4d4d4]">Castle Festival</span>
@@ -351,29 +373,29 @@
       <div id="tab-pa" class="tab-panel hidden divide-y divide-[#161616]">
         <button onclick="openVideo('vViOvvPFwJs', 'Alo!Stari - Nea gusi')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
           <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Alo!Stari - Nea gusi</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
         </button>
         <button onclick="openVideo('66TU59wUSAc', 'RANR - Vse si ti')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
           <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">RANR - Vse si ti</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
         </button>
         <button onclick="openVideo('2_x8poPcf8A', 'Regen - Youth')" class="w-full py-4 flex items-baseline justify-between gap-4 text-left group hover:bg-white/[0.02] px-2 -mx-2 transition-colors">
           <span class="text-sm sm:text-base text-[#e6e6e6] group-hover:text-white">Regen - Youth</span>
-          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="hidden sm:inline text-[#666666] group-hover:text-white transition-colors ml-2">Watch →</span></span>
+          <span class="font-mono text-xs text-[#707070] shrink-0">Music Video <span class="row-play text-[#666666] ml-2 select-none">▸</span></span>
         </button>
       </div>
     </section>
 
     <!-- 03 About -->
     <section id="about" class="max-w-5xl mx-auto px-6 pb-24 md:pb-32 scroll-mt-20">
-      <div class="flex items-baseline gap-3 mb-10 border-b border-[#1c1c1c] pb-4">
+      <div class="flex items-baseline gap-3 mb-10 border-b border-[#1c1c1c] pb-4 select-none">
         <span class="font-mono text-xs text-[#666666]">03</span>
         <h2 class="font-mono text-xs tracking-[0.2em] uppercase text-[#d4d4d4]">About</h2>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-14 items-center">
         <div class="md:col-span-5 max-w-sm mx-auto md:mx-0 w-full">
-          <div class="relative aspect-[4/5] w-full overflow-hidden bg-[#121212] border border-[#1f1f1f]">
+          <div class="relative aspect-[4/5] w-full overflow-hidden bg-[#121212] border border-[#1f1f1f] select-none">
             <img
               src="about.jpg"
               alt="Adnan Salkić on set"
@@ -381,6 +403,7 @@
               class="w-full h-full object-cover object-[47%_46%] scale-[1.3] origin-[47%_46%] pointer-events-none select-none"
             >
           </div>
+          <p class="mt-2.5 font-mono text-[11px] text-[#5e5e5e] text-right">Photo: Taja Horvat</p>
         </div>
 
         <div class="md:col-span-7 text-center md:text-left">
@@ -389,12 +412,12 @@
           </p>
 
           <div class="mt-12 flex flex-col items-center md:items-start gap-2.5">
-            <span class="font-mono text-[11px] tracking-[0.2em] uppercase text-[#6e6e6e]">
+            <span class="font-mono text-[11px] tracking-[0.2em] uppercase text-[#6e6e6e] select-none">
               For bookings
             </span>
             <a
               href="mailto:hello@adnanvisuals.com"
-              class="inline-block font-mono text-sm sm:text-base text-white border-b border-[#444444] hover:border-white pb-1 transition-colors"
+              class="email-glow inline-block font-mono text-sm sm:text-base text-white border-b border-[#444444] hover:border-white pb-1"
             >
               hello@adnanvisuals.com
             </a>
@@ -405,7 +428,7 @@
   </main>
 
   <!-- Minimal Footer -->
-  <footer class="border-t border-[#1a1a1a] py-10 px-6">
+  <footer class="border-t border-[#1a1a1a] py-10 px-6 select-none">
     <div class="max-w-5xl mx-auto flex flex-col items-center gap-4 text-center">
       <div class="flex items-center gap-6 font-mono text-xs tracking-[0.14em] uppercase text-[#8a8a8a]">
         <a href="mailto:hello@adnanvisuals.com" class="hover:text-white transition-colors">Email</a>
@@ -421,8 +444,8 @@
     <div class="w-full max-w-5xl" onclick="event.stopPropagation()">
       <div class="flex items-center justify-between mb-3">
         <p id="video-title" class="font-mono text-xs text-[#cfcfcf] truncate pr-4"></p>
-        <button onclick="closeVideo()" class="font-mono text-xs tracking-[0.15em] uppercase text-[#888888] hover:text-white transition-colors shrink-0">
-          Close [Esc]
+        <button onclick="closeVideo()" aria-label="Close video" class="p-2 -mr-2 text-[#aaaaaa] hover:text-white transition-colors shrink-0 text-xl leading-none select-none">
+          &#x2715;
         </button>
       </div>
       <div class="relative aspect-video w-full bg-black border border-[#222222]">
